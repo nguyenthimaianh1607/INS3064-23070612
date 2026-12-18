@@ -1,0 +1,44 @@
+# Archives and videos (never commit to GitHub)
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+
+# Dependencies
+vendor/
+node_modules/
+
+# Environment and local secrets
+.env
+.env.local
+.env.*.local
+
+# Logs and runtime storage
+*.log
+storage/logs/*
+!storage/logs/.htaccess
+!storage/logs/.gitkeep
+storage/ratelimit/*
+!storage/ratelimit/.htaccess
+!storage/ratelimit/.gitkeep
+
+# Uploaded media (keep folder placeholders and .htaccess)
+public/uploads/*
+!public/uploads/.gitkeep
+!public/uploads/.htaccess
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
