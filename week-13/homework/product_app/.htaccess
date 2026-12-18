@@ -1,0 +1,6 @@
+Options -Indexes
+RewriteEngine On
+RewriteRule ^(?:app|config|sql|public)(?:/|$) - [F,L,NC]
+RewriteRule ^(?:\.|README\.md$) - [F,L,NC]
+RewriteRule ^$ %{REQUEST_URI}login [R=302,L]
+RewriteRule . public/index.php [END]

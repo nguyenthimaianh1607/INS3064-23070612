@@ -1,0 +1,13 @@
+Options -Indexes
+RewriteEngine On
+
+# Protect sensitive application directories
+RewriteRule ^(config|sql|storage|app)/ - [F,L]
+
+# Map static assets and uploads to public/
+RewriteRule ^(css|js|uploads)/(.*)$ public/$1/$2 [L]
+
+# Route all other requests to public/index.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ public/index.php [L,QSA]

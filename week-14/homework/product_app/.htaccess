@@ -1,0 +1,15 @@
+Options -Indexes
+RewriteEngine On
+
+# Block direct web access to sensitive folders
+RewriteRule ^(config|database|storage|app)/ - [F,L]
+
+# Route static assets and uploaded images to public/
+RewriteCond %{REQUEST_URI} /assets/ [OR]
+RewriteCond %{REQUEST_URI} /uploads/
+RewriteRule ^(.*)$ public/$1 [L]
+
+# Route all other requests to public/index.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ public/index.php [L,QSA]
