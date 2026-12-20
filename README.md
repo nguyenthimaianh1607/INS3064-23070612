@@ -5,14 +5,14 @@ Course repository for **INS3064 — Multimedia Design and Web Development** (VNU
 - **Student Name:** Nguyen Thi Mai Anh
 - **Student ID:** 23070612
 - **Class:** MIS2023B3
-- **Previous Repository Name (if renamed):** N/A *(update if this repository was renamed from an older name)*
+- **Previous Repository Name:** N/A
 
 ---
 
 ## OBS Demo Videos
 
 - **YouTube Playlist Title:** `INS3064 - 23070612 - Nguyen Thi Mai Anh`
-- **YouTube Playlist URL:** `[Paste YouTube Playlist URL here — set visibility to Unlisted or Public]`
+- **YouTube Playlist URL:** https://www.youtube.com/playlist?list=PLcprEUJKk3QA
 
 All demo videos follow the official naming convention:
 `INS3064 | WNN | Homework NN | <Topic> | 23070612` or `INS3064 | WNN | Exercise | <Topic> | 23070612`
@@ -25,7 +25,7 @@ All demo videos follow the official naming convention:
 
 | Week | Topic | Assignment | Code | Demo Video |
 |---|---|---|---|---|
-| 01 | Introduction to PHP | Exercise — Hello, Personal Info, Greeting | [week-01/exercise](week-01/exercise) | `[Paste YouTube URL]` |
+| 01 | Introduction to PHP | Exercise — Hello, Personal Info, Greeting | [week-01/exercise](week-01/exercise) | https://youtu.be/9lw72XGq3Iw |
 | 01 | Introduction to PHP | Homework 01 — Personal Portfolio (`portfolio.php`) | [week-01/homework](week-01/homework) | `[Paste YouTube URL]` |
 | 02 | Programming with PHP | Exercise — BMI, Multiplication Table, Primes | [week-02/exercise](week-02/exercise) | `[Paste YouTube URL]` |
 | 02 | Programming with PHP | Homework 02 — Student Grade Calculator (`grade_calculator.php`) | [week-02/homework](week-02/homework) | `[Paste YouTube URL]` |
