@@ -6,14 +6,14 @@ date_default_timezone_set('Asia/Ho_Chi_Minh');
 $firstName = "Mai Anh";
 $lastName = "Nguyen Thi";
 $fullName = $lastName . " " . $firstName; // String concatenation
-$studentId = "23070XXX"; // Replace with your actual student ID
+$studentId = "23070612";
 $major = "Digital Business & E-Commerce Management";
 $university = "Vietnam National University, Hanoi";
 $city = "Hanoi";
 $country = "Vietnam";
 $location = "$city, $country"; // Variable interpolation
-$email = "maianh.nguyen@example.com"; // Replace with your email
-$githubUser = "guswkd00";
+$email = "nguyenthimaianh1607@gmail.com";
+$githubUser = "nguyenthimaianh1607";
 $githubUrl = "https://github.com/" . $githubUser; // String concatenation
 $initials = "MA";
 
