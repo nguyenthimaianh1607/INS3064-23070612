@@ -1,2 +1,2 @@
 ## Demo Video
-https://www.youtube.com/watch?v=PgrRRKG21Bk
+https://youtu.be/PgrRRKG21Bk
