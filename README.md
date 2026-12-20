@@ -45,20 +45,20 @@ All demo videos follow the official naming convention:
 
 | Week | Topic | Assignment | Code | Demo Video |
 |---|---|---|---|---|
-| 09 | Error Handling and Debugging | Exercise — Error Handling & Debugging | [week-09/exercise](week-09/exercise) | `[Paste YouTube URL]` |
+| 09 | Error Handling and Debugging | Exercise — Error Handling & Debugging | [week-09/exercise](week-09/exercise) | — |
 | 09 | Error Handling and Debugging | Homework 09 — Error-Safe Calculator (`calculator.php`) | [week-09/homework](week-09/homework) | https://youtu.be/95sdkMfyD6M |
-| 10 | PHP with MySQL | Exercise — PDO Connection & Queries | [week-10/exercise](week-10/exercise) | `[Paste YouTube URL]` |
+| 10 | PHP with MySQL | Exercise — PDO Connection & Queries | [week-10/exercise](week-10/exercise) | — |
 | 10 | PHP with MySQL | Homework 10 — Contact Manager CRUD (`contact_manager/`) | [week-10/homework](week-10/homework) | https://youtu.be/9dotwH5_YJI |
-| 11 | Programming Techniques | Exercise — Reusable Functions & MVC Refactoring | [week-11/exercise](week-11/exercise) | `[Paste YouTube URL]` |
-| 11 | Programming Techniques | Homework 11 — MVC Contact Manager (`contact_manager/`) | [week-11/homework](week-11/homework) | `[Paste YouTube URL]` |
-| 12 | Web Application Development | Exercise — CRUD & File Uploads | [week-12/exercise](week-12/exercise) | `[Paste YouTube URL]` |
-| 12 | Web Application Development | Homework 12 — Product Manager CRUD (`product_app/`) | [week-12/homework](week-12/homework) | `[Paste YouTube URL]` |
-| 13 | Cookies and Sessions | Exercise — Cookies, Sessions & Auth Guards | [week-13/exercise](week-13/exercise) | `[Paste YouTube URL]` |
+| 11 | Programming Techniques | Exercise — Reusable Functions & MVC Refactoring | [week-11/exercise](week-11/exercise) | — |
+| 11 | Programming Techniques | Homework 11 — MVC Contact Manager (`contact_manager/`) | [week-11/homework](week-11/homework) | — |
+| 12 | Web Application Development | Exercise — CRUD & File Uploads | [week-12/exercise](week-12/exercise) | — |
+| 12 | Web Application Development | Homework 12 — Product Manager CRUD (`product_app/`) | [week-12/homework](week-12/homework) | — |
+| 13 | Cookies and Sessions | Exercise — Cookies, Sessions & Auth Guards | [week-13/exercise](week-13/exercise) | — |
 | 13 | Cookies and Sessions | Homework 13 — Product App with Authentication (`product_app/`) | [week-13/homework](week-13/homework) | https://youtu.be/FG_Tg7Fs-ag |
-| 14 | Security Methods | Exercise — Security Hardening | [week-14/exercise](week-14/exercise) | `[Paste YouTube URL]` |
-| 14 | Security Methods | Homework 14 — Hardened Product App (`product_app/`, `SECURITY_CHECKLIST.md`) | [week-14/homework](week-14/homework) | `[Paste YouTube URL]` |
-| 15 | jQuery and AJAX | Exercise — jQuery & AJAX Interactions | [week-15/exercise](week-15/exercise) | `[Paste YouTube URL]` |
-| 15 | jQuery and AJAX | Homework 15 — Product App with Live AJAX (`product_app/`) | [week-15/homework](week-15/homework) | `[Paste YouTube URL]` |
+| 14 | Security Methods | Exercise — Security Hardening | [week-14/exercise](week-14/exercise) | — |
+| 14 | Security Methods | Homework 14 — Hardened Product App (`product_app/`, `SECURITY_CHECKLIST.md`) | [week-14/homework](week-14/homework) | — |
+| 15 | jQuery and AJAX | Exercise — jQuery & AJAX Interactions | [week-15/exercise](week-15/exercise) | — |
+| 15 | jQuery and AJAX | Homework 15 — Product App with Live AJAX (`product_app/`) | [week-15/homework](week-15/homework) | — |
 
 ---
 
