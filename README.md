@@ -26,18 +26,18 @@ All demo videos follow the official naming convention:
 | Week | Topic | Assignment | Code | Demo Video |
 |---|---|---|---|---|
 | 01 | Introduction to PHP | Exercise — Hello, Personal Info, Greeting | [week-01/exercise](week-01/exercise) | https://youtu.be/9lw72XGq3Iw |
-| 01 | Introduction to PHP | Homework 01 — Personal Portfolio (`portfolio.php`) | [week-01/homework](week-01/homework) | `[Paste YouTube URL]` |
-| 02 | Programming with PHP | Exercise — BMI, Multiplication Table, Primes | [week-02/exercise](week-02/exercise) | `[Paste YouTube URL]` |
-| 02 | Programming with PHP | Homework 02 — Student Grade Calculator (`grade_calculator.php`) | [week-02/homework](week-02/homework) | `[Paste YouTube URL]` |
-| 03 | Dynamic Websites and Forms | Exercise — Contact, Calculator, Login Forms | [week-03/exercise](week-03/exercise) | `[Paste YouTube URL]` |
-| 03 | Dynamic Websites and Forms | Homework 03 — Multi-Page Registration & Survey (`register.php`, `survey.php`, `summary.php`) | [week-03/homework](week-03/homework) | `[Paste YouTube URL]` |
-| 04 | Introduction to MySQL | Exercise — Student, Product, Library Schemas | [week-04/exercise](week-04/exercise) | `[Paste YouTube URL]` |
+| 01 | Introduction to PHP | Homework 01 — Personal Portfolio (`portfolio.php`) | [week-01/homework](week-01/homework) | https://youtu.be/p9a51dT8Qd4 |
+| 02 | Programming with PHP | Exercise — BMI, Multiplication Table, Primes | [week-02/exercise](week-02/exercise) | https://youtu.be/jxedGjUE-Is |
+| 02 | Programming with PHP | Homework 02 — Student Grade Calculator (`grade_calculator.php`) | [week-02/homework](week-02/homework) | https://youtu.be/SFy1KgxzFzc |
+| 03 | Dynamic Websites and Forms | Exercise — Contact, Calculator, Login Forms | [week-03/exercise](week-03/exercise) | https://youtu.be/mkznFaBwXQs |
+| 03 | Dynamic Websites and Forms | Homework 03 — Multi-Page Registration & Survey (`register.php`, `survey.php`, `summary.php`) | [week-03/homework](week-03/homework) | https://youtu.be/SY-mFtYJoyY |
+| 04 | Introduction to MySQL | Exercise — Student, Product, Library Schemas | [week-04/exercise](week-04/exercise) | https://youtu.be/-6yw-T4wafk |
 | 04 | Introduction to MySQL | Homework 04 — University Database (`university_db.sql`) | [week-04/homework](week-04/homework) | https://youtu.be/aagpZ1DxDNw |
-| 05 | Introduction to SQL | Exercise — Basic CRUD, Advanced Queries, Reporting | [week-05/exercise](week-05/exercise) | `[Paste YouTube URL]` |
+| 05 | Introduction to SQL | Exercise — Basic CRUD, Advanced Queries, Reporting | [week-05/exercise](week-05/exercise) | https://youtu.be/MW4VDg4K5xM |
 | 05 | Introduction to SQL | Homework 05 — University SQL Queries (`university_queries.sql`) | [week-05/homework](week-05/homework) | https://youtu.be/TItv5P0IyZw |
-| 06 | Database Design | Exercise — Blog & E-commerce Schema Design | [week-06/exercise](week-06/exercise) | `[Paste YouTube URL]` |
-| 06 | Database Design | Homework 06 — Bookstore ERD & 3NF Schema (`bookstore_erd.md`, `bookstore_db.sql`) | [week-06/homework](week-06/homework) | https://www.youtube.com/watch?v=PgrRRKG21Bk |
-| 07 | Advanced SQL | Exercise — JOINs, Aggregates, Complex Queries | [week-07/exercise](week-07/exercise) | `[Paste YouTube URL]` |
+| 06 | Database Design | Exercise — Blog & E-commerce Schema Design | [week-06/exercise](week-06/exercise) | https://youtu.be/iHESfGgfjeo |
+| 06 | Database Design | Homework 06 — Bookstore ERD & 3NF Schema (`bookstore_erd.md`, `bookstore_db.sql`) | [week-06/homework](week-06/homework) | https://youtu.be/PgrRRKG21Bk |
+| 07 | Advanced SQL | Exercise — JOINs, Aggregates, Complex Queries | [week-07/exercise](week-07/exercise) | https://youtu.be/jioktIleHQs |
 | 07 | Advanced SQL | Homework 07 — Bookstore Advanced SQL Queries (`bookstore_queries.sql`) | [week-07/homework](week-07/homework) | https://youtu.be/asS6qjEbsgI |
 | 08 | Review & Midterm Exam | Midterm Review Notes | [week-08](week-08) | N/A (In-class exam) |
 
