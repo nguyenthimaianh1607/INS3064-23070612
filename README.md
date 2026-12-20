@@ -5,7 +5,7 @@ Course repository for **INS3064 — Multimedia Design and Web Development** (VNU
 - **Student Name:** Nguyen Thi Mai Anh
 - **Student ID:** 23070612
 - **Class:** MIS2023B3
-- **Previous Repository Name:** N/A
+- **Previous Repository Name:** (https://github.com/nguyenthimaianh1607/23070612_INS3064_NguyenThiMaiAnh)
 
 ---
 
