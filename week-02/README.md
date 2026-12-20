@@ -1,3 +1,3 @@
 ## Demo Videos
-- **Exercise:** [Paste YouTube URL]
-- **Homework:** [Paste YouTube URL]
+- **Exercise:** https://youtu.be/jxedGjUE-Is
+- **Homework:** https://youtu.be/SFy1KgxzFzc
