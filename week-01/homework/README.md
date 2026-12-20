@@ -1,4 +1,2 @@
-
-
-## Demo video
+## Demo Video
 [Paste YouTube URL]
